@@ -1,45 +1,189 @@
-
-# Hi there, I'm **Vibodha Liyanage** 👋
-Welcome to my GitHub profile! I'm a passionate developer dedicated to building innovative solutions and continuously learning new technologies.
-## About Me
-Hello! I'm **Vibodha Liyanage**. I am a software developer with a keen interest in exploring new technologies and creating efficient solutions to real-world problems.
-- 🔭 **Current Projects:** Working on web and Desktop apps with focus on user experiences.
-- 👯 **Collaboration:** Open to exciting collaboration opportunities.
-- 📫 **Contact:** Reach me at vibodaliyanage274@gmail.com.
-- ⚡ **Fun Fact:** Love traveling, solving tech challenges.
-
-
-
-
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/vibodha.liyanage.1/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vibodha-liyanage-b87188281/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vibodaliyanage274@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vibodhaliyanage&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=vibodhaliyanage&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vibodhaliyanage&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vibodhaliyanage&theme=darcula&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-
----
-[![](https://visitcount.itsvg.in/api?id=vibodhaliyanage&icon=0&color=0)](https://visitcount.itsvg.in)
-
-![snake gif](https://github.com/vibodhaliyanage/vibodhaliyanage/blob/output/github-snake-dark.svg)
-
-  ## 💰 You can help me by Donating
- 
+<a id="top"></a>
+<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/VibodhaDimuthLiyanage) 
+<img src="./assets/header.svg" width="100%" alt="Vibodha Liyanage — Full-Stack Developer"/>
+
+<a href="https://github.com/vibodhaliyanage">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Vibodha+%F0%9F%91%8B;I+build+web+%26+desktop+apps;Java+%E2%80%A2+JavaScript+%E2%80%A2+Python+%E2%80%A2+PHP;Turning+ideas+into+clean+experiences" alt="Typing intro"/>
+</a>
+
+<p>
+  <a href="https://linkedin.com/in/vibodha-liyanage-b87188281/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vibodaliyanage274@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://facebook.com/vibodha.liyanage.1/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://github.com/vibodhaliyanage"><img src="https://komarev.com/ghpvc/?username=vibodhaliyanage&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views"/></a>
+</p>
+
 </div>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## 🧑‍💻 About Me
+
+I'm a **software developer** who enjoys turning real-world problems into fast, reliable and well-designed software. I work across the stack — from **Java desktop apps** to **modern web platforms** — with a strong focus on user experience.
+
+```js
+const vibodha = {
+  role:        "Full-Stack Developer",
+  focus:       ["Web Apps", "Desktop Apps", "User Experience"],
+  currently:   "Building web & desktop products with a UX-first mindset",
+  openTo:      "Collaborations & freelance projects",
+  funFact:     "Love traveling and solving tech challenges ✈️🧩",
+};
+```
+
+- 🔭 **Working on** — web and desktop applications focused on great user experiences
+- 🤝 **Open to** — exciting collaborations and freelance opportunities
+- 📫 **Reach me** — [vibodaliyanage274@gmail.com](mailto:vibodaliyanage274@gmail.com)
+
+---
+
+## 🛠️ Tech Stack
+
+<table>
+  <tr>
+    <td align="center" width="150"><b>Languages</b></td>
+    <td>
+      <a href="https://www.java.com" target="_blank" title="Java"><img src="https://skillicons.dev/icons?i=java" width="44" alt="Java"/></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" alt="JavaScript"/></a>
+      <a href="https://www.python.org" target="_blank" title="Python"><img src="https://skillicons.dev/icons?i=python" width="44" alt="Python"/></a>
+      <a href="https://www.php.net" target="_blank" title="PHP"><img src="https://skillicons.dev/icons?i=php" width="44" alt="PHP"/></a>
+      <a href="https://learn.microsoft.com/powershell/" target="_blank" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell" width="44" alt="PowerShell"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Frontend</b></td>
+    <td>
+      <a href="https://react.dev" target="_blank" title="React"><img src="https://skillicons.dev/icons?i=react" width="44" alt="React"/></a>
+      <a href="https://tailwindcss.com" target="_blank" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="44" alt="Tailwind CSS"/></a>
+      <a href="https://getbootstrap.com" target="_blank" title="Bootstrap"><img src="https://skillicons.dev/icons?i=bootstrap" width="44" alt="Bootstrap"/></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="44" alt="HTML5"/></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="44" alt="CSS3"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Backend</b></td>
+    <td>
+      <a href="https://nodejs.org" target="_blank" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="44" alt="Node.js"/></a>
+      <a href="https://spring.io" target="_blank" title="Spring"><img src="https://skillicons.dev/icons?i=spring" width="44" alt="Spring"/></a>
+      <a href="https://laravel.com" target="_blank" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel" width="44" alt="Laravel"/></a>
+      <a href="https://wordpress.org" target="_blank" title="WordPress"><img src="https://skillicons.dev/icons?i=wordpress" width="44" alt="WordPress"/></a>
+      <a href="https://httpd.apache.org" target="_blank" title="Apache"><img src="https://skillicons.dev/icons?i=apache" width="44" alt="Apache"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Mobile &amp; Desktop</b></td>
+    <td>
+      <a href="https://reactnative.dev" target="_blank" title="React Native"><img src="https://skillicons.dev/icons?i=react" width="44" alt="React Native"/></a>
+      <a href="https://unity.com" target="_blank" title="Unity"><img src="https://skillicons.dev/icons?i=unity" width="44" alt="Unity"/></a>
+      <a href="https://www.arduino.cc" target="_blank" title="Arduino"><img src="https://skillicons.dev/icons?i=arduino" width="44" alt="Arduino"/></a>
+      <a href="https://openjfx.io" target="_blank" title="JavaFX"><img src="https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="40" alt="JavaFX"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Databases</b></td>
+    <td>
+      <a href="https://www.mysql.com" target="_blank" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="44" alt="MySQL"/></a>
+      <a href="https://www.mongodb.com" target="_blank" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="44" alt="MongoDB"/></a>
+      <a href="https://firebase.google.com" target="_blank" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase" width="44" alt="Firebase"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Cloud &amp; Tools</b></td>
+    <td>
+      <a href="https://cloud.google.com" target="_blank" title="Google Cloud"><img src="https://skillicons.dev/icons?i=gcp" width="44" alt="Google Cloud"/></a>
+      <a href="https://www.cloudflare.com" target="_blank" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare" width="44" alt="Cloudflare"/></a>
+      <a href="https://maven.apache.org" target="_blank" title="Apache Maven"><img src="https://skillicons.dev/icons?i=maven" width="44" alt="Apache Maven"/></a>
+      <a href="https://git-scm.com" target="_blank" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" alt="Git"/></a>
+      <a href="https://github.com" target="_blank" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"/></a>
+      <a href="https://code.visualstudio.com" target="_blank" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="44" alt="VS Code"/></a>
+      <a href="https://www.jetbrains.com/idea/" target="_blank" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea" width="44" alt="IntelliJ IDEA"/></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="150"><b>Design</b></td>
+    <td>
+      <a href="https://www.adobe.com/products/illustrator.html" target="_blank" title="Adobe Illustrator"><img src="https://skillicons.dev/icons?i=ai" width="44" alt="Adobe Illustrator"/></a>
+      <a href="https://www.figma.com" target="_blank" title="Figma"><img src="https://skillicons.dev/icons?i=figma" width="44" alt="Figma"/></a>
+      <a href="https://www.canva.com" target="_blank" title="Canva"><img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="40" alt="Canva"/></a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/vibodhaliyanage?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api?username=vibodhaliyanage&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" alt="GitHub stats"/></a>
+<a href="https://github.com/vibodhaliyanage?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vibodhaliyanage&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=8" alt="Top languages"/></a>
+
+<a href="https://github.com/vibodhaliyanage"><img src="https://streak-stats.demolab.com?user=vibodhaliyanage&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak"/></a>
+
+
+</div>
+
+---
+
+## 🏆 Highlights
+
+<div align="center">
+  <a href="https://github.com/vibodhaliyanage?tab=followers"><img src="https://img.shields.io/github/followers/vibodhaliyanage?style=for-the-badge&logo=github&label=Followers&color=7c3aed&labelColor=0d1117" alt="Followers"/></a>
+  <a href="https://github.com/vibodhaliyanage?tab=repositories"><img src="https://img.shields.io/github/stars/vibodhaliyanage?style=for-the-badge&logo=github&label=Total%20Stars&color=f59e0b&labelColor=0d1117" alt="Total stars"/></a>
+  <a href="https://github.com/vibodhaliyanage"><img src="https://img.shields.io/badge/Coding%20Since-2023-2563eb?style=for-the-badge&logo=git&logoColor=white&labelColor=0d1117" alt="Coding since 2023"/></a>
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <a href="https://github.com/vibodhaliyanage">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vibodhaliyanage/vibodhaliyanage/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vibodhaliyanage/vibodhaliyanage/output/github-snake.svg"/>
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/vibodhaliyanage/vibodhaliyanage/output/github-snake-dark.svg"/>
+  </picture>
+  </a>
+</div>
+
+---
+
+## 🎮 Off the Keyboard
+
+<p align="center">
+  <a href="https://store.steampowered.com"><img src="https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white" alt="Steam"/></a>
+  <a href="https://www.riotgames.com"><img src="https://img.shields.io/badge/Riot%20Games-D32936?style=flat-square&logo=riotgames&logoColor=white" alt="Riot Games"/></a>
+  <a href="https://www.ubisoft.com"><img src="https://img.shields.io/badge/Ubisoft-1F1F1F?style=flat-square&logo=ubisoft&logoColor=white" alt="Ubisoft"/></a>
+  <a href="https://www.nvidia.com"><img src="https://img.shields.io/badge/NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA"/></a>
+  <a href="https://www.google.com/maps"><img src="https://img.shields.io/badge/Traveling-0EA5E9?style=flat-square&logo=googlemaps&logoColor=white" alt="Traveling"/></a>
+</p>
+
+---
+
+## ✍️ Dev Quote
+
+<div align="center">
+  <a href="https://github.com/PiyushSuthar/github-readme-quotes"><img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"/></a>
+</div>
+
+---
+
+## 💜 Support My Work
+
+<div align="center">
+
+If you find my projects useful, consider buying me a coffee — it keeps the code flowing!
+
+<a href="https://paypal.me/VibodhaDimuthLiyanage">
+  <img src="https://img.shields.io/badge/Donate%20with%20PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal"/>
+</a>
+
+</div>
+
+<p align="center"><a href="#top">⬆ Back to top</a></p>
+
+<!-- ===================== FOOTER ===================== -->
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting"/>
