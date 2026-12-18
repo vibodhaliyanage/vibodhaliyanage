@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Vibodha Liyanage — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="55%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <clipPath id="clip"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <circle cx="1040" cy="60" r="120" fill="#7c3aed" opacity="0.18"/>
+    <circle cx="150" cy="220" r="140" fill="#2563eb" opacity="0.14"/>
+    <path fill="#a78bfa" opacity="0.18">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 200 Q300 150 600 200 T1200 200 V260 H0Z;
+                M0 200 Q300 250 600 200 T1200 200 V260 H0Z;
+                M0 200 Q300 150 600 200 T1200 200 V260 H0Z"/>
+    </path>
+    <path fill="#60a5fa" opacity="0.14">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0 220 Q300 260 600 215 T1200 220 V260 H0Z;
+                M0 220 Q300 185 600 225 T1200 220 V260 H0Z;
+                M0 220 Q300 260 600 215 T1200 220 V260 H0Z"/>
+    </path>
+    <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="58" font-weight="800" fill="url(#txt)">
+      Vibodha Liyanage
+      <animate attributeName="opacity" from="0" to="1" dur="1.2s" fill="freeze"/>
+    </text>
+    <text x="600" y="158" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="20" letter-spacing="3" fill="#ddd6fe" opacity="0">
+      FULL-STACK DEVELOPER  •  WEB &amp; DESKTOP  •  UX-FOCUSED
+      <animate attributeName="opacity" from="0" to="0.95" begin="0.6s" dur="1.2s" fill="freeze"/>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#24243e"/>
+      <stop offset="50%" stop-color="#302b63"/>
+      <stop offset="100%" stop-color="#0f0c29"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bg)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0 30 Q300 0 600 30 T1200 30 V110 H0Z;
+              M0 30 Q300 60 600 30 T1200 30 V110 H0Z;
+              M0 30 Q300 0 600 30 T1200 30 V110 H0Z"/>
+  </path>
+  <text x="600" y="80" text-anchor="middle" font-family="'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="18" letter-spacing="2" fill="#ddd6fe">Thanks for visiting ✨</text>
+</svg>
